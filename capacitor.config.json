@@ -1,0 +1,9 @@
+{
+  "appId": "com.taxix.driver",
+  "appName": "TAXI X سائق",
+  "webDir": "www",
+  "server": {
+    "url": "https://dztaxi.github.io/taxix-driver.html",
+    "cleartext": false
+  }
+}
