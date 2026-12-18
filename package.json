@@ -1,11 +1,12 @@
 {
   "name": "taxix-driver-app",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "تطبيق TAXI X للسائق: غلاف أندرويد لصفحة السائق على الموقع",
+  "description": "تطبيق TAXI X للسائق مع تتبع الموقع في الخلفية",
   "dependencies": {
     "@capacitor/core": "6.1.2",
     "@capacitor/android": "6.1.2",
-    "@capacitor/cli": "6.1.2"
+    "@capacitor/cli": "6.1.2",
+    "@capacitor-community/background-geolocation": "1.2.7"
   }
 }

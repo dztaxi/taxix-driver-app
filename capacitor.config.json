@@ -5,5 +5,13 @@
   "server": {
     "url": "https://dztaxi.github.io/taxix-driver.html",
     "cleartext": false
+  },
+  "android": {
+    "useLegacyBridge": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
   }
 }
